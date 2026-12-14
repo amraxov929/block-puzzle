@@ -1,0 +1,8 @@
+node_modules/
+.claude/
+
+# Android build output (see android/.gitignore for the rest)
+android/app/build/
+android/.gradle/
+*.apk
+*.aab

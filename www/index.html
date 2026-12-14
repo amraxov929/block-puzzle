@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Block Puzzle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="topRightControls" class="top-right-controls">
+      <button id="themeBtn" class="corner-btn" title="Tema Seç">🎨</button>
+      <button id="inGameRestartBtn" class="corner-btn hidden" title="Yeniden Başla">↻</button>
+      <button id="quitBtn" class="corner-btn hidden" title="Ana Menü">✕</button>
+    </div>
+
+    <div id="startScreen">
+      <div class="start-glow" id="startGlow"></div>
+      <div id="heroBlock" class="hero-block"></div>
+      <h1 class="game-title">BLOCK PUZZLE</h1>
+      <p class="game-tagline">Bulmaca Ustası Ol</p>
+      <div class="best-badge">
+        <span class="best-badge-label">🏆 En Yüksek Skor</span>
+        <span class="best-badge-value" id="startBest">0</span>
+      </div>
+      <button id="playBtn"><span class="play-icon">▶</span>OYNA</button>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div class="score-box">
+        <span class="score-label">⚡ SKOR</span>
+        <span class="score-value" id="score">0</span>
+      </div>
+      <div class="score-box record">
+        <span class="score-label">🏆 REKOR</span>
+        <span class="score-value" id="best">0</span>
+      </div>
+    </div>
+    <canvas id="game" width="400" height="594" class="hidden"></canvas>
+
+    <div id="themeModal" class="hidden">
+      <div class="theme-modal-content">
+        <h3>Tema Seç</h3>
+        <div class="theme-picker" id="themePicker">
+          <button class="theme-swatch" data-theme="nature">
+            <span class="swatch-preview"></span>
+            Doğa
+          </button>
+          <button class="theme-swatch" data-theme="elemental">
+            <span class="swatch-preview"></span>
+            Elementer
+          </button>
+          <button class="theme-swatch" data-theme="gemstone">
+            <span class="swatch-preview"></span>
+            Değerli Taşlar
+          </button>
+          <button class="theme-swatch" data-theme="exotic">
+            <span class="swatch-preview"></span>
+            Egzotik
+          </button>
+        </div>
+        <button id="closeThemeBtn">Kapat</button>
+      </div>
+    </div>
+
+    <div id="gameOverOverlay" class="hidden">
+      <h2>Oyun Bitti</h2>
+      <p>Skor: <span id="finalScore">0</span></p>
+      <div class="gameover-actions">
+        <button id="restartBtn">Yeniden Başla</button>
+        <button id="menuBtn">Ana Menü</button>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
